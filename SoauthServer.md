@@ -1,1 +1,1 @@
-### SoauthServer模块是oidc文档中所描述的op角色
+ SoauthServer模块是oidc文档中所描述的op角色，运行此模块时请确保数据库连接正确
