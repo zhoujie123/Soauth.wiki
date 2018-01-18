@@ -3,3 +3,8 @@
 * 接收authorization_code请求, 验证rp端参数，根据请求类型选择发放Token还是code。
 * 签名access_token(授权token), id_token(认证token), refresh_token(刷新token)。
 * 解密token。
+
+
+测试类
+* [AbstractControllerTestNG](https://github.com/zhoujie123/Soauth/blob/master/SoauthServer/src/test/java/com/soauth/server/testcontroller/AbstractControllerTestNG.java) 类为接口(web package下)抽象类,主要通过MockMvc执行请求, 实例化接口
+类似于集成测试环境。
