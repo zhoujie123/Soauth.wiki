@@ -10,9 +10,9 @@
 * [AbstractControllerTestNG](https://github.com/zhoujie123/Soauth/blob/master/SoauthServer/src/test/java/com/soauth/server/testcontroller/AbstractControllerTestNG.java) 类为接口(web package下)抽象类,主要通过MockMvc执行请求, 实例化接口
 类似于集成测试环境。
 
-[ValidatorAuthorizationCodeAccessTokenTest](https://github.com/zhoujie123/Soauth/blob/master/SoauthServer/src/test/java/com/soauth/server/ValidatorAuthorizationCodeAccessTokenTest.java)类为模拟一个请求测试授权码模式下的Code和Token生成。
+* [ValidatorAuthorizationCodeAccessTokenTest](https://github.com/zhoujie123/Soauth/blob/master/SoauthServer/src/test/java/com/soauth/server/ValidatorAuthorizationCodeAccessTokenTest.java)类为模拟一个请求测试授权码模式下的Code和Token生成。
 
-[TestUserInfo](https://github.com/zhoujie123/Soauth/blob/master/SoauthServer/src/test/java/com/soauth/server/TestUserInfo.java)TestUserInfo 用于测试使用Token获取受保护资源。
+* [TestUserInfo](https://github.com/zhoujie123/Soauth/blob/master/SoauthServer/src/test/java/com/soauth/server/TestUserInfo.java)TestUserInfo 用于测试使用Token获取受保护资源。
 
 
 
